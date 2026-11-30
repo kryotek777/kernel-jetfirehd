@@ -5,7 +5,7 @@
  * Defines for what uname() should return 
  */
 #ifndef UTS_SYSNAME
-#define UTS_SYSNAME "Linux Kryotek"
+#define UTS_SYSNAME "Linux-Kryotek"
 #endif
 
 #ifndef UTS_NODENAME
